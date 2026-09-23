@@ -1,0 +1,10 @@
+{
+  "pages": 18,
+  "latex_warnings": 0,
+  "layout": "All pages rendered and visually inspected; figures and dense equations additionally inspected at larger scale.",
+  "numerical_table": "Independent floating-point evaluation; not a certified enclosure.",
+  "budget_expansion": "Exact rational comparison at 36 parameter triples.",
+  "lean_source_audit": "Existing 2026-09-23 audit; all 118 recorded hashes matched the local standalone package. No new Lean build was needed for this manuscript-only change.",
+  "tex_sha256": "832f258d7daecf5aab73207c3f0a20adb829f044eca6f87b9f5e4547b7d874de",
+  "pdf_sha256": "d82f813b78139a286b8db7ca1da49b3a9526bfa8abd5ef0a6adbccfe7f32a645"
+}

@@ -7,3 +7,4 @@ __pycache__/
 OptimalQuadrature/CertifiedLeCamBuild.txt
 OptimalQuadrature/CertifiedLeCamAudit.txt
 OptimalQuadrature/CertifiedLeCamVerification.json
+paper/build/

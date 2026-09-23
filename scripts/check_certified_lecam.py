@@ -72,10 +72,13 @@ MODULES = [
     "LeCamFullContinuum",
     "LeCamArbitrarySampleDesign", "LeCamThresholdObstruction",
     "LeCamPracticalLikelihood", "LeCamPracticalAssembly",
+    "LeCamSharpContinuumEnergy", "LeCamSharpGaussianTV", "LeCamSharpGaussianProfile",
+    "LeCamSharpZigzag", "LeCamSharpContinuumMinimax",
     "CertifiedContinuumLeCam",
     "CertifiedBlockLocalLimit", "CertifiedLeCam",
 ]
 LIKELIHOOD_MODULES = {
+    "LeCamSharpGaussianTV", "LeCamSharpGaussianProfile",
     "LeCamLikelihood", "LeCamUniformLikelihood", "LeCamBridgeScore", "ConservedLeCamBridgeScore",
     "LeCamGaussianLikelihood",
     "LeCamScoreCorrection", "LeCamLipschitzDiscretization", "LeCamPathReconstruction",
@@ -87,6 +90,7 @@ LIKELIHOOD_MODULES = {
     "LeCamCosecantRemainder", "LeCamDiscreteGaussianAssembly", "LeCamCosecantSpectralSchedule",
 }
 BLOCK_MODULES = {
+    "LeCamSharpContinuumEnergy", "LeCamSharpZigzag", "LeCamSharpContinuumMinimax",
     "LeCamBalancedBlockSchedule",
     "LeCamDyadicCoordinates",
     "LeCamCompatibleCoordinates",
@@ -302,7 +306,9 @@ def main() -> None:
             "Actual fine-grid conserved binary exponential experiment, occupied fraction 1/2",
             "Verified existential diagonal design: 2^j equal blocks of 2(k_j+1)^8 sites",
             "One fixed infinite Gaussian sequence with integral dyadic coordinates and deleted constant mode",
-            "Exact centered L2 energy identification and uniform tail-energy bound",
+            "Exact centered L2 energy identification and sharp uniform 1/12 tail-energy bound",
+            "Exact all-event Gaussian TV formula and sharp worst-case noise-fill reconstruction error",
+            "Minimax over all Markov reconstruction kernels: M*error tends to R/sqrt(24*pi) for M=2^j",
             "Two explicit parameter-independent Markov kernels with a proved uniform error tending to zero"
         ],
         "not_claimed": [

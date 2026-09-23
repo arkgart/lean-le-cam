@@ -66,6 +66,41 @@ of degree K in `product_i (1 + exp(a_i) z)`. The proved recurrence enables
 O(NK) arithmetic operations with O(K) stored coefficients. Integer bit complexity
 also depends on precision and coefficient size.
 
+## Sharp continuum reconstruction
+
+Read the accompanying 18-page [paper](paper/paper.pdf), with editable
+[LaTeX source](paper/paper.tex) and [reproduction notes](paper/README.md).
+
+The extension audit covers **117 modules and 1,083 public declarations**, with
+zero warnings and only the three standard axioms listed above. See the
+[verification record](verification/sharp-reconstruction-audit.json).
+
+The sharp reconstruction extension proves an exact worst-case bound for the
+existing Gaussian noise-fill kernel. For the bounded Lipschitz score ball of
+radius R, retain M = 2^j coordinates of the actual infinite Gaussian sequence.
+With r = R/(sqrt(12) M), the worst-case total variation error is exactly
+
+\[
+F(r)=2\Phi(r/2)-1.
+\]
+
+For the minimax error over **all** Markov reconstruction kernels using this
+same observation, the library proves
+
+\[
+\tfrac12F(2r)\le\delta_M\le F(r),\qquad
+M\delta_M\longrightarrow R/\sqrt{24\pi}.
+\]
+
+The lower bound uses an explicit continuous alternating ramp with zero average
+in every observed cell. Its two signs have identical observed laws and separated
+full Gaussian laws. All bounds quantify over every measurable event.
+
+See [the theorem and scope notes](OptimalQuadrature/LeCamSharpContinuumMinimax.md)
+and [the Lean assembly](OptimalQuadrature/LeCamSharpContinuumMinimax.lean).
+The exact finite-M minimax error is not identified. These are bounds for the
+Gaussian reconstruction stage; the discrete-to-Gaussian error remains separate.
+
 ## Numerical examples
 
 ```sh
@@ -116,8 +151,7 @@ module list. It also records source hashes and verifies the pinned dependency
 revision when the dependency has Git metadata. A prepared mathlib checkout can
 be supplied with `--dependency-root /path/to/mathlib`.
 
-[The extraction manifest](verification/source-manifest.json) records the hashes
-of the original 112 proof modules. [The release verification summary](verification/initial-audit.json)
+[The extraction manifest](verification/source-manifest.json) records the source hashes, including the sharp extension. [The release verification summary](verification/initial-audit.json)
 records the standalone audit. CI independently fetches pinned dependencies,
 builds the Lake project, runs the axiom audit, and checks the numerical scripts.
 Generated build artifacts and local-path logs are excluded from version control.

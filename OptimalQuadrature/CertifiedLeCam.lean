@@ -1,3 +1,4 @@
+import OptimalQuadrature.LeCamSharpContinuumMinimax
 import OptimalQuadrature.LeCamPracticalAssembly
 import OptimalQuadrature.LeCamArbitrarySampleDesign
 import OptimalQuadrature.LeCamThresholdObstruction

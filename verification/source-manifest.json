@@ -2,7 +2,7 @@
   "source": "Extracted from the audited Le Cam package; original Lean module names and proof text retained.",
   "lean_toolchain": "leanprover/lean4:v4.30.0-rc2",
   "mathlib_revision": "5450b53e5ddc75d46418fabb605edbf36bd0beb6",
-  "local_source_modules": 112,
+  "local_source_modules": 117,
   "source_sha256": {
     "OptimalQuadrature/FiniteLeCam.lean": "1122f6e3152127b619a19b0829cd092638f3996926b0eaefce0377847d21b37e",
     "OptimalQuadrature/LeCamCoupling.lean": "6aa14cb8a08762213cfa9e8434e0a8ea44dc9b94f168006e623e0255352cd25b",
@@ -113,8 +113,13 @@
     "OptimalQuadrature/LeCamThresholdObstruction.lean": "c23a61262bf093b42f199947c0007ada735e00621976246019fbb15f4c30333f",
     "OptimalQuadrature/LeCamPracticalLikelihood.lean": "cc939a0ed46778dcfc49e98e6d9af5509b68c4d4411dcaf57d119510deb8d416",
     "OptimalQuadrature/LeCamPracticalAssembly.lean": "b96e3232866792a17d2cf494608b627a725920a32ca8e3a523f61f530b91830b",
+    "OptimalQuadrature/LeCamSharpContinuumEnergy.lean": "209d294eabf8ebc602cba7cf015cd1eb2f7279457683fcf7f1b88afb4467dba3",
+    "OptimalQuadrature/LeCamSharpGaussianTV.lean": "6906cfc5d6af722d3048a909b09853259377099e45d8b4cc9eda6c18e442a5fb",
+    "OptimalQuadrature/LeCamSharpGaussianProfile.lean": "e21d8de97bdb93d7d958eabb346f3e194d31592701dc28a3de16f396af3c86a7",
+    "OptimalQuadrature/LeCamSharpZigzag.lean": "5f431de13270bddcb879afb756c08c9672cb32338bec1a9f8272f61edb04e1a0",
+    "OptimalQuadrature/LeCamSharpContinuumMinimax.lean": "371150bf1876af06e032fd4d2dd3e50d0805ae6e70bd848d42a3aa97699839a0",
     "OptimalQuadrature/CertifiedContinuumLeCam.lean": "90a273af637fae863a636d3e355eb3e4014c392f29a2188a246021cb18feb7de",
     "OptimalQuadrature/CertifiedBlockLocalLimit.lean": "e34f00f26330ce81ebceb704fd40703d035033f2300d95e9625a3f2e8f2d61ac",
-    "OptimalQuadrature/CertifiedLeCam.lean": "3d4282fc96453da9ac209a34006d7d9908ff3984adeff802154e5c1e5c2d4dec"
+    "OptimalQuadrature/CertifiedLeCam.lean": "677d9374a7c067272d400ae15a439496b4bffeede76986fbf01c0e6da8423791"
   }
 }

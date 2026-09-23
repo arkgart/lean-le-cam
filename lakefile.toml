@@ -1,0 +1,15 @@
+name = "certifiedLeCam"
+version = "0.1.0"
+keywords = ["math", "probability", "statistics", "Le Cam", "formalization"]
+defaultTargets = ["CertifiedLeCam"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "5450b53e5ddc75d46418fabb605edbf36bd0beb6"
+
+[[lean_lib]]
+name = "OptimalQuadrature"
+
+[[lean_lib]]
+name = "CertifiedLeCam"

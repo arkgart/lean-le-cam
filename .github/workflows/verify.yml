@@ -1,0 +1,51 @@
+name: Verify proofs and numerical certificates
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      LEAN_NUM_THREADS: 2
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: 'false'
+          build: 'true'
+          test: 'false'
+          lint: 'false'
+          use-mathlib-cache: 'true'
+      - name: Check standalone dependency closure
+        run: python3 scripts/check_package.py
+      - name: Recompile and audit every public declaration
+        run: python3 scripts/check_certified_lecam.py --dependency-root .lake/packages/mathlib
+      - name: Upload verification report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lean-verification
+          path: |
+            OptimalQuadrature/CertifiedLeCamVerification.json
+            OptimalQuadrature/CertifiedLeCamAudit.txt
+            OptimalQuadrature/CertifiedLeCamBuild.txt
+          if-no-files-found: ignore
+  numerical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test rational interval calculations
+        run: python3 -m unittest discover -s scripts/lecam -p 'test_*.py'
+      - name: Reproduce retained numerical certificates
+        run: |
+          python3 scripts/lecam/practical_likelihood.py --output OptimalQuadrature/LeCamPracticalLikelihoodAudit.json
+          python3 scripts/lecam/threshold_audit.py --radius 1 --error 0.05 --output OptimalQuadrature/LeCamThresholdAudit.json
+          git diff --exit-code -- OptimalQuadrature/LeCamPracticalLikelihoodAudit.json OptimalQuadrature/LeCamThresholdAudit.json

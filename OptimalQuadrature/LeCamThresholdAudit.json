@@ -1,0 +1,27 @@
+{
+  "radius": "1",
+  "target_event_error": "1/20",
+  "computation": "Exact rational interval arithmetic; decimals below are display only",
+  "moment_constant_interval_display": [
+    "7230562748.50592319",
+    "7230562748.50592319"
+  ],
+  "score_coefficient_interval_display": [
+    "3.13686225960489181E+20",
+    "3.13686225960489181E+20"
+  ],
+  "necessary_blocks_for_current_bound_lower_display": "6.27372451920978363E+21",
+  "exact_integer_lower_witness": 6273724000000000000000,
+  "least_dyadic_resolution_certified_by_full_published_budget": 73,
+  "blocks_at_that_resolution": 9444732965739290427392,
+  "full_budget_interval_display": [
+    "0.0467263345745624598",
+    "0.0467263345745624598"
+  ],
+  "previous_resolution_fails_by_exact_rational_lower_bound": true,
+  "practical_threshold_found": false,
+  "sample_size_N_threshold_certified": false,
+  "scope": "Resolution threshold for the existing existential balanced design only",
+  "statistical_lower_bound": false,
+  "lean_theorem_for_coarse_obstruction": "five_percent_budget_requires_sextillion_blocks"
+}

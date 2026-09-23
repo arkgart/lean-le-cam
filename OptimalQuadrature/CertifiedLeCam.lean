@@ -1,0 +1,30 @@
+import OptimalQuadrature.LeCamPracticalAssembly
+import OptimalQuadrature.LeCamArbitrarySampleDesign
+import OptimalQuadrature.LeCamThresholdObstruction
+import OptimalQuadrature.LeCamWhitenedSequenceAssembly
+import OptimalQuadrature.LeCamUniformConservedMoments
+import OptimalQuadrature.LeCamBernoulliLogJet
+import OptimalQuadrature.LeCamDistance
+import OptimalQuadrature.LeCamDecision
+import OptimalQuadrature.LeCamMixture
+import OptimalQuadrature.LeCamExclusion
+import OptimalQuadrature.ConservedLeCamExperiment
+import OptimalQuadrature.LeCamExponentialStability
+import OptimalQuadrature.LeCamExamples
+import OptimalQuadrature.LeCamLikelihood
+import OptimalQuadrature.LeCamUniformLikelihood
+import OptimalQuadrature.LeCamBridgeScore
+import OptimalQuadrature.ConservedLeCamBridgeScore
+
+import OptimalQuadrature.LeCamLogVandermonde
+import OptimalQuadrature.LeCamGaussianLikelihood
+import OptimalQuadrature.CertifiedBlockLocalLimit
+import OptimalQuadrature.CertifiedContinuumLeCam
+
+/-!
+# Certified finite Le Cam comparison and measure-level likelihood estimates
+
+Self-contained entry point, importing only this package and mathlib.
+See CertifiedLeCam.md for theorem statements, build instructions, and the
+the completed balanced-design continuum equivalence theorem in LeCamFullContinuum.md.
+-/
